@@ -7,6 +7,7 @@ build: strip-metadata
 	emacs -Q --script lisp/build.el
 	cp -r media/* public/media/
 	perl -pi -e 's|\.\./media/|./media/|g' public/*.html
+	perl -pi -e 's{(href|src)="\.\.?/}{$$1="https://cobac.eu/}g' public/rss.xml
 
 strip-metadata:
 	exiftool -all= -overwrite_original media/*.jpeg media/*.jpg media/*.png 2>/dev/null || true
@@ -15,4 +16,3 @@ strip-metadata:
 fetch:
 	curl -o lisp/org-static-blog.el https://raw.githubusercontent.com/bastibe/org-static-blog/refs/heads/master/org-static-blog.el
 	curl -o lisp/htmlize.el https://raw.githubusercontent.com/emacsorphanage/htmlize/refs/heads/master/htmlize.el
-	curl -o lisp/dash.el https://raw.githubusercontent.com/magnars/dash.el/refs/heads/master/dash.el

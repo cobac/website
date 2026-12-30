@@ -4,7 +4,7 @@
 <title><![CDATA[Coba]]></title>
 <description><![CDATA[Coba]]></description>
 <link>https://cobac.eu/</link>
-<lastBuildDate>Sat, 19 Dec 2026 19:08:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:48:00 +0100</lastBuildDate>
 <item>
   <title><![CDATA[do it like a horse]]></title>
   <description><![CDATA[
@@ -20,7 +20,7 @@ During christmas 2024 I got sick and I was bored, so I practiced how to cough li
 It's a good exercise in breath control and it's less aggressive than a normal cough, so it doesn't strain the throat as much.
 </p>
 
-<audio controls src="../media/like-a-horse.mp3"></audio>
+<audio controls src="https://cobac.eu/media/like-a-horse.mp3"></audio>
 
 <p>
 Now I can even sneeze like a horse.
@@ -35,7 +35,7 @@ Now I can even sneeze like a horse.
   <description><![CDATA[
 <div class="taglist">
 
-<a href="./tags.html#food">food</a></div>
+<a href="https://cobac.eu/tags.html#food">food</a></div>
 </div>
 <div class="post-date">
 ~ 2026-03-08</div><p>
@@ -93,7 +93,7 @@ Bolognese in the fridge, bolognese in the freezer. Bolognese in lasagna with alm
   <description><![CDATA[
 <div class="taglist">
 
-<a href="./tags.html#data">data</a></div>
+<a href="https://cobac.eu/tags.html#data">data</a></div>
 </div>
 <div class="post-date">
 ~ 2026-02-11</div><p>
@@ -168,7 +168,7 @@ dbt constructs a DAG of all the relations in your project, so it knows that it n
 
 
 <figure id="fig-dbt-simple-dag">
-<img src="../media/dbt-simple-dag.svg" alt="source:erp__customer -&gt; stg_erp__customers -&gt; current_customers" class="org-svg">
+<img src="https://cobac.eu/media/dbt-simple-dag.svg" alt="source:erp__customer -&gt; stg_erp__customers -&gt; current_customers" class="org-svg">
 
 </figure>
 </div>
@@ -200,7 +200,7 @@ dbt constructs a DAG of all the relations in your project, so it knows that it n
   <description><![CDATA[
 <div class="taglist">
 
-<a href="./tags.html#food">food</a></div>
+<a href="https://cobac.eu/tags.html#food">food</a></div>
 </div>
 <div class="post-date">
 ~ 2026-01-26</div><p>
